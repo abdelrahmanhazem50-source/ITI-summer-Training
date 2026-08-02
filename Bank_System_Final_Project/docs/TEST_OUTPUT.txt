@@ -1,0 +1,28 @@
+Saved accounts loaded.
+
+========== Bank System ==========
+1) Create account
+2) Deposit
+3) Withdraw
+4) Transfer
+5) Display all accounts
+6) Search account by owner
+7) Exit
+=================================
+Enter your choice: 
+ID          Owner                 Type             Balance
+----------------------------------------------------------
+S1001       Ahmed Hassan          Savings          5000.00
+C1002       Mona Ali              Checking         2400.00
+S1003       Omar Adel             Savings          1800.00
+
+========== Bank System ==========
+1) Create account
+2) Deposit
+3) Withdraw
+4) Transfer
+5) Display all accounts
+6) Search account by owner
+7) Exit
+=================================
+Enter your choice: Data saved. Goodbye.
